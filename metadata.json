@@ -1,0 +1,6 @@
+{
+  "name": "Habibi Music 2.0",
+  "description": "Premium gold-themed music platform featuring search, user accounts, server-side folder sync, and offline song playback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
